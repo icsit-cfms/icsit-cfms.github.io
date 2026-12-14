@@ -57,7 +57,7 @@ let serial=0;
 function msg(t,bad=false){$('status').textContent=t;$('status').className=bad?'notice error':'small muted';}
 function validBridgeOrigin(origin){
   try{const u=new URL(origin);return u.protocol==='https:' &&
-    (u.hostname==='script.googleusercontent.com'||u.hostname.endsWith('.script.googleusercontent.com'));}catch(_){return false;}
+    (u.hostname==='script.googleusercontent.com'||u.hostname.endsWith('.script.googleusercontent.com')||u.hostname.endsWith('-script.googleusercontent.com'));}catch(_){return false;}
 }
 function call(action,payload){
  return new Promise((resolve,reject)=>{
