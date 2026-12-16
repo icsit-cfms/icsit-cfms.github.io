@@ -1,170 +1,52 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CFMS Faculty Portal · ICS/IT</title>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFMS Course Document Submission | ICS/IT</title>
+<meta name="description" content="Faculty course document submission guidelines for the ICS/IT Course Folder Management System at the University of Agriculture Peshawar.">
 <style>
-:root{--g:#174f36;--bg:#f3f7f4;--ink:#213d30;--line:#d6e5dc;--soft:#e5eee8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,Arial,sans-serif;line-height:1.55}
-header{background:var(--g);color:#fff;padding:22px clamp(18px,5vw,70px)}
-header strong{font-size:21px}header small{display:block;opacity:.85}
-main{max-width:1120px;margin:auto;padding:32px 20px}h1{font-size:clamp(25px,4vw,36px);margin:0 0 8px}
-h2{font-size:19px;margin:0 0 16px}.muted{color:#5d6f64}
-.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:23px;margin-bottom:18px}
-.notice{padding:11px 14px;background:#fff5da;color:#6d550e;border-radius:8px;margin:12px 0}
-.error{background:#fbeaea;color:#8d2424}.success{background:#e2f3e6;color:#14643a}
-.small{font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:12px}
-.course{border:1px solid var(--line);padding:13px;border-radius:11px;background:#fbfdfb}
-.course p{margin:3px 0;color:#63776a}.bar{height:8px;border-radius:8px;background:var(--soft);overflow:hidden;margin-top:8px}
-.bar span{height:100%;display:block;background:#2a8554}
-label{display:block;font-weight:650;margin:12px 0 5px}select,input{width:100%;padding:10px;border:1px solid #b7cbc0;border-radius:8px;background:#fff}
-button{padding:10px 15px;border:0;border-radius:8px;background:var(--g);color:#fff;cursor:pointer;font:inherit}
-button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#e6f0e9;color:var(--g)}
-ul{list-style:none;padding:0;margin:0}li{padding:9px 0;border-bottom:1px solid #edf2ef}
-footer{color:#688074;text-align:center;padding:25px} [hidden]{display:none!important}
+:root{--g:#164c34;--muted:#587062;--line:#d8e5da;--bg:#f5f8f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#193a2b;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--g);color:#fff;padding:20px max(24px,calc((100vw - 1060px)/2))}
+header a{color:#fff;text-decoration:none;font-weight:700}header small{display:block;color:#cce5d4;font-size:13px}
+main{max-width:1060px;margin:auto;padding:42px 24px 65px}
+h1{font-size:clamp(29px,5vw,46px);letter-spacing:-.025em;line-height:1.2;margin:9px 0 14px}
+h2{font-size:23px;margin:4px 0 15px}
+p{color:var(--muted)}.eyebrow{text-transform:uppercase;letter-spacing:.09em;color:#257b4f;font-size:12px;font-weight:800}
+.panel{border:1px solid var(--line);border-radius:15px;background:white;padding:25px;margin:20px 0}
+.notice{border-left:4px solid #b69126;padding:13px 18px;border-radius:5px;background:#fff7df;color:#694f11;margin:23px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.tile{border:1px solid var(--line);padding:19px;border-radius:11px}
+.tile strong{display:block;font-size:18px}.tile p{margin:5px 0 0}
+li{margin:10px 0}a{color:#166342}
+.pill{display:inline-block;border-radius:24px;background:#e2eee5;padding:5px 11px;color:#1f6844;font-size:12px;font-weight:700}
+footer{text-align:center;border-top:1px solid var(--line);padding:27px;color:#66776d;font-size:13px}
 </style></head><body>
-<header><strong>CFMS · ICS/IT</strong><small>The University of Agriculture, Peshawar · Spring 2026 (pilot)</small></header>
+<header><a href="index.html">ICS/IT · CFMS</a><small>The University of Agriculture, Peshawar</small></header>
 <main>
-<div class="panel" id="login">
-<h1>Faculty sign-in</h1>
-<p class="muted">Sign in with the Gmail or university account registered for your assigned course.</p>
-<div class="notice">Security pilot: uploads and reminders are disabled until access tests are complete.</div>
-<div id="googleLogin"></div><p id="status" class="small muted" role="status">Preparing secure connection…</p>
+<span class="eyebrow">Spring 2026 · Faculty submission</span>
+<h1>Course document upload</h1>
+<p>Upload course folder documents through the verified Google Forms workflow after it is activated by the coordinator.</p>
+<div class="notice"><strong>Upload form not yet open.</strong> The Google Forms submission link will appear here after the owner completes verification and a successful pilot upload. Do not submit student attendance, grades or other sensitive records through an unverified link.</div>
+<div class="panel">
+<h2>Submission procedure</h2>
+<ol>
+<li>Open the official CFMS Google Form once its link is published here.</li>
+<li>Sign in with the Google account registered for your teaching allocation.</li>
+<li>Select your assigned course and section (BS Software Engineering or BS Cyber Security).</li>
+<li>Choose one of the 19 course-document categories and attach the file(s).</li>
+<li>Submit. The system checks your registered email and course assignment before marking the upload complete.</li>
+</ol>
+<p><strong>Important:</strong> A Google Forms receipt confirms that the form received your response, not that CFMS accepted the files. Mismatched course allocations are rejected by the coordinator's private validation service.</p>
 </div>
-<div id="dashboard" hidden>
-<div class="panel"><h1>Course folders</h1><p class="muted" id="who"></p><button class="secondary" id="signout">Sign out</button></div>
-<div class="panel"><h2>Assigned courses</h2><div class="grid" id="cards"></div></div>
-<div class="panel"><h2>Course document checklist</h2><label for="allocation">Select course</label><select id="allocation"></select><ul id="items"></ul></div>
-<div class="panel"><h2>Upload a document</h2><p class="muted small">Allowed: PDF, Word, Excel, PowerPoint, TXT, PNG and JPEG. Maximum 20 MB per file. Uploads remain disabled for the pilot.</p>
 <div class="grid">
-<div><label for="category">Category</label><select id="category"></select></div>
-<div><label for="file">File</label><input id="file" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.png,.jpg,.jpeg"></div>
-</div><p><button id="upload" disabled>Upload file</button></p><p id="uploadMessage" role="status"></p></div>
+<div class="tile"><strong>16 mandatory categories</strong><p>Core teaching, assessments, attendance and course evaluation evidence.</p></div>
+<div class="tile"><strong>3 optional categories</strong><p>Supplementary feedback, improvement plans and supporting materials.</p></div>
+<div class="tile"><strong>Verified account required</strong><p>Use the same Google email provided to the CFMS coordinator.</p></div>
 </div>
-</main><footer>ICS/IT · Course Folder Management System · Private database · Pilot only</footer>
-<iframe id="bridge" title="CFMS private backend connection" hidden referrerpolicy="no-referrer"></iframe>
-<script>
-'use strict';
-// For GitHub Pages, the OAuth CLIENT ID is a public identifier, not a secret.
-// Copy the complete Web application client ID issued for this project.
-const OAUTH_CLIENT_ID='REPLACE_WITH_YOUR_WEB_OAUTH_CLIENT_ID';
-const APPS_SCRIPT_URL='https://script.google.com/macros/s/AKfycbwVoufI_VW0uyA7dEXCrmCKdkrk9RqGeH_op1i-YPFwh2YPi4clSAOrTvD-rgqmdJbX/exec';
-const PROTOCOL='ICSIT-CFMS-BRIDGE-V1';
-const bridge=document.getElementById('bridge');
-const $=id=>document.getElementById(id);
-let ready=false,googleToken=null,session=null,bridgeOrigin=null;
-const pending=new Map();
-let serial=0;
-function msg(t,bad=false){$('status').textContent=t;$('status').className=bad?'notice error':'small muted';}
-function validBridgeOrigin(origin){
-  try{const u=new URL(origin);return u.protocol==='https:' &&
-    (u.hostname==='script.googleusercontent.com'||u.hostname.endsWith('.script.googleusercontent.com')||u.hostname.endsWith('-script.googleusercontent.com'));}catch(_){return false;}
-}
-function call(action,payload){
- return new Promise((resolve,reject)=>{
-  if(!ready||!bridgeOrigin)return reject(new Error('Secure backend connection is unavailable.'));
-  if(!googleToken)return reject(new Error('Google sign-in is required.'));
-  if(!['viewData','saveSubmission'].includes(action))return reject(new Error('Unknown action.'));
-  const id=String(++serial);
-  pending.set(id,{resolve,reject});
-  bridge.contentWindow.postMessage({protocol:PROTOCOL,type:'call',id,action,token:googleToken,payload},bridgeOrigin);
- });
-}
-window.addEventListener('message',ev=>{
- if(ev.source!==bridge.contentWindow || !validBridgeOrigin(ev.origin))return;
- const data=ev.data;
- if(!data||data.protocol!==PROTOCOL)return;
- if(data.type==='ready'){
-  bridgeOrigin=ev.origin;ready=true;
-  msg('Secure backend connected. You can sign in.');
-  if(googleToken)load();
- } else if(data.type==='result' && pending.has(data.id)){
-  const task=pending.get(data.id);pending.delete(data.id);
-  if(data.ok)task.resolve(data.value);else task.reject(new Error(data.error||'Request failed.'));
- }
-});
-function addText(parent,tag,text,cls){
- const el=document.createElement(tag);el.textContent=String(text||'');
- if(cls)el.className=cls;parent.appendChild(el);return el;
-}
-function render(){
- const cards=$('cards');cards.replaceChildren();
- $('allocation').replaceChildren();$('category').replaceChildren();
- const list=session.checklist;
- session.allocations.forEach(a=>{
-  const box=document.createElement('div');box.className='course';
-  addText(box,'strong',a.course);addText(box,'p',a.program+' · Section '+a.section);
-  const n=list.filter(d=>d.required).length;
-  const d=list.filter(c=>c.required&&a.submitted.includes(c.id)).length;
-  addText(box,'span',d+' / '+n+' mandatory categories complete','small');
-  const bar=document.createElement('div');bar.className='bar';
-  const fill=document.createElement('span');fill.style.width=(n?100*d/n:0)+'%';
-  bar.appendChild(fill);box.appendChild(bar);cards.appendChild(box);
-  const option=new Option(a.program+' · '+a.course+' · Section '+a.section,a.id);
-  $('allocation').appendChild(option);
- });
- list.forEach(item=>$('category').appendChild(new Option(item.name,item.id)));
- drawChecklist();
- $('upload').disabled=!session.uploadEnabled || !session.allocations.length;
-}
-function drawChecklist(){
- const selected=session.allocations.find(a=>a.id===$('allocation').value),ul=$('items');
- ul.replaceChildren();
- if(!selected){addText(ul,'li','No allocated courses.');return;}
- session.checklist.forEach(item=>{
-  addText(ul,'li',(selected.submitted.includes(item.id)?'✓ ':'○ ')+item.name+(item.required?' · Required':' · Optional'));
- });
-}
-$('allocation').addEventListener('change',drawChecklist);
-async function load(){
- msg('Verifying your registered account and loading course allocations…');
- try{
-  const data=await call('viewData');
-  if(!data||!Array.isArray(data.allocations)||!Array.isArray(data.checklist))throw new Error('Invalid backend data.');
-  session=data;$('who').textContent=data.email+' · '+data.role;
-  $('login').hidden=true;$('dashboard').hidden=false;render();
- }catch(err){msg(err.message,true);}
-}
-function signedIn(response){
- if(!response||!response.credential){msg('Google sign-in was not completed.',true);return;}
- googleToken=response.credential;
- if(ready)load(); else msg('Google identity received. Connecting to the private database…');
-}
-$('signout').onclick=()=>{
- googleToken=null;session=null;
- $('dashboard').hidden=true;$('login').hidden=false;
- if(window.google?.accounts?.id)google.accounts.id.disableAutoSelect();
- msg('Signed out of this portal session.');
-};
-$('upload').onclick=()=>{
- const file=$('file').files[0];if(!file)return $('uploadMessage').textContent='Select a file.';
- if(file.size>20*1024*1024)return $('uploadMessage').textContent='File exceeds 20 MB.';
- if(!session?.uploadEnabled)return $('uploadMessage').textContent='Uploads are disabled in this pilot.';
- $('upload').disabled=true;
- const reader=new FileReader();
- reader.onload=async()=>{
-  try{
-   await call('saveSubmission',{allocationId:$('allocation').value,documentId:$('category').value,
-     fileName:file.name,mimeType:file.type,base64:String(reader.result).split(',')[1]});
-   $('uploadMessage').textContent='File uploaded.';await load();
-  }catch(err){$('uploadMessage').textContent=err.message;}
-  finally{$('upload').disabled=!session?.uploadEnabled;}
- };
- reader.readAsDataURL(file);
-};
-function init(){
- if(!/^[0-9]+-[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(OAUTH_CLIENT_ID)){
-  msg('OAuth Client ID needs to be inserted into faculty.html before sign-in can be tested.',true);return;
- }
- bridge.src=APPS_SCRIPT_URL+'?mode=bridge';
- let count=0;
- const timer=setInterval(()=>{
-  if(window.google?.accounts?.id){
-   clearInterval(timer);
-   google.accounts.id.initialize({client_id:OAUTH_CLIENT_ID,callback:signedIn,auto_select:false});
-   google.accounts.id.renderButton($('googleLogin'),{theme:'outline',size:'large',text:'signin_with'});
-  }else if(++count>50){clearInterval(timer);msg('Google sign-in library could not load.',true);}
- },200);
- setTimeout(()=>{if(!ready)msg('Backend bridge not connected. Redeploy Apps Script with Bridge.html and the new Code.gs.',true);},14000);
-}
-init();
-</script></body></html>
+<div class="panel">
+<h2>Supported documents</h2>
+<p>PDF, Word, Excel, PowerPoint, plain text and common image formats. The maximum allowed size in the final form will be shown beside its upload question.</p>
+<span class="pill">Google Forms · Private Google Drive · Google Sheets</span>
+</div>
+<a href="index.html">Return to CFMS homepage</a>
+</main>
+<footer>ICS/IT · Course Folder Management System · University of Agriculture, Peshawar</footer>
+</body></html>
