@@ -1,1 +1,78 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ICS/IT | Course Folder Management System</title><style>*{box-sizing:border-box}body{margin:0;font:16px system-ui,sans-serif;color:#18372b;background:#f4f7f4}header{background:#123f2e;color:white;padding:24px max(5vw,20px)}header small{display:block;color:#c7e4d1}main{max-width:1100px;margin:auto;padding:48px 24px}h1{font-size:clamp(32px,5vw,56px);line-height:1.1;margin:18px 0}p{line-height:1.65}.tag{display:inline-block;background:#e1ebdf;padding:8px 14px;border-radius:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:30px 0}article{background:white;border:1px solid #d7e3d8;border-radius:14px;padding:24px}article h2{font-size:20px}button{background:#246344;color:white;padding:12px 20px;border:0;border-radius:8px;font:inherit}button:disabled{opacity:.65}footer{border-top:1px solid #d7e3d8;padding:24px;text-align:center;color:#496356}</style></head><body><header><strong>ICS/IT · CFMS</strong><small>The University of Agriculture, Peshawar</small></header><main><span class="tag">Development prototype · No live data</span><h1>Course Folder<br>Management System</h1><p>A centralized platform for academic documentation, faculty submissions and course folder compliance monitoring.</p><button disabled>Faculty sign-in — integration pending</button><div class="grid"><article><h2>Faculty portal</h2><p>Manage course documents, teaching plans, assessments and submission deadlines.</p></article><article><h2>Coordinator portal</h2><p>Monitor course-wise compliance, overdue submissions and weekly progress.</p></article><article><h2>Administration</h2><p>Manage programs, semesters, course allocations and document requirements.</p></article></div><h2>Initial programs</h2><div class="grid"><article>BS Software Engineering</article><article>BS Cyber Security</article></div><h2>Course folder framework</h2><p>19 document categories · 16 mandatory · 3 optional. Private storage and authenticated access will be configured before live use.</p></main><footer>Institute of Computer Sciences and Information Technology · Development preview</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICS/IT CFMS | Course Folder Management System</title>
+<meta name="description" content="Course Folder Management System for BS Software Engineering and BS Cyber Security, The University of Agriculture, Peshawar.">
+<style>
+:root{color-scheme:light;--green:#164c34;--deep:#0e3525;--pale:#e8f2eb;--ink:#18392b;--muted:#537063;--line:#d7e5da}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:#f5f8f5;color:var(--ink)}
+header{background:var(--green);color:#fff}
+.wrap{max-width:1130px;margin:auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px}
+.brand{font-size:20px;font-weight:750;line-height:1.2}.brand small{display:block;font-size:12px;font-weight:450;color:#c4dfcf;margin-top:7px}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.hero{padding:76px 0 72px;background:linear-gradient(128deg,#f4faf6 0%,#e6f1e8 100%)}
+.eyebrow{text-transform:uppercase;letter-spacing:.1em;font-weight:750;font-size:12px;color:#2c7850}
+h1{font-size:clamp(35px,5.5vw,59px);line-height:1.08;letter-spacing:-.035em;margin:14px 0 20px;max-width:780px}
+.lead{max-width:680px;font-size:18px;color:#476657;margin:0 0 27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.button{background:var(--green);border-radius:9px;padding:12px 19px;color:white;text-decoration:none;font-weight:700}
+.button.secondary{background:white;border:1px solid #bfd4c7;color:var(--green)}
+.note{padding:12px 16px;border-left:4px solid #b28a1c;background:#fff7df;border-radius:5px;max-width:730px;font-size:14px;margin-top:30px;color:#604d18}
+section{padding:55px 0}h2{font-size:28px;line-height:1.25;margin:0 0 12px}
+.sub{margin:0 0 24px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:17px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted)}
+.stat{font-size:31px;font-weight:750;color:var(--green)}
+.tag{display:inline-block;padding:5px 11px;border-radius:99px;background:var(--pale);color:var(--green);font-size:13px;font-weight:650}
+ol{padding-left:24px}li{margin:9px 0}
+footer{border-top:1px solid var(--line);text-align:center;padding:27px;color:#627a6d;font-size:13px}
+@media(max-width:600px){nav{align-items:flex-start;flex-direction:column;padding:17px 0;gap:9px}.hero{padding:48px 0}section{padding:35px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><div class="brand">ICS/IT · CFMS<small>The University of Agriculture, Peshawar</small></div><a href="#about">About the system</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Spring 2026 · January–July 2026</div>
+<h1>Course Folder<br>Management System</h1>
+<p class="lead">A centralized academic documentation system for faculty, program coordinators and administrators of the Institute of Computer Sciences and Information Technology.</p>
+<div class="actions">
+<a class="button" href="faculty.html">Faculty portal — pilot</a>
+<a class="button secondary" href="#workflow">How CFMS works</a>
+</div>
+<div class="note"><strong>Current availability:</strong> The website is published for review. Faculty authentication and secure uploads remain under testing; do not submit course documents or student records yet.</div>
+</div></div>
+<section id="about"><div class="wrap">
+<h2>Built for organized course documentation</h2>
+<p class="sub">Initial scope: BS Software Engineering and BS Cyber Security.</p>
+<div class="grid">
+<div class="card"><h3>Faculty portal</h3><p>View assigned courses, track checklist progress, and submit required evidence once secure uploads are activated.</p></div>
+<div class="card"><h3>Coordinator overview</h3><p>Monitor course-wise completion, missing documentation and semester progress. Coordinator reporting is under development.</p></div>
+<div class="card"><h3>Administrative controls</h3><p>Manage approved faculty, semester settings, course allocations and archival records through the private backend.</p></div>
+</div></div></section>
+<section style="background:#eef5ef"><div class="wrap">
+<h2>Initial framework</h2>
+<div class="grid">
+<div class="card"><div class="stat">2</div><p>Degree programs</p></div>
+<div class="card"><div class="stat">19</div><p>Document categories</p></div>
+<div class="card"><div class="stat">16</div><p>Mandatory categories</p></div>
+<div class="card"><div class="stat">3</div><p>Optional categories</p></div>
+</div></div></section>
+<section id="workflow"><div class="wrap">
+<h2>How it will work</h2>
+<ol>
+<li>Faculty sign in using an approved Google account.</li>
+<li>They select an assigned course and its section.</li>
+<li>They upload documents against the course checklist into private Drive storage.</li>
+<li>Submission records and completion status update in the private database.</li>
+<li>The coordinator reviews progress and receives scheduled reports after the pilot is approved.</li>
+</ol>
+<p class="sub">Google Sheets and Google Drive remain private. The public website never contains student marks, attendance, faculty account records, or administrator credentials.</p>
+</div></section>
+</main>
+<footer>© 2026 ICS/IT · The University of Agriculture, Peshawar · CFMS pilot</footer>
+</body></html>
